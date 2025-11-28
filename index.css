@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+body{
+    background-color: rgb(7, 7, 70);
+}
+
+.container{
+    padding: 15px 10px;
+    width: 80%;
+    position: absolute;
+    top: 30%;
+    left: 10%;
+
+}
+
+.container h2{
+    font-size: 40px;
+    border-bottom:3px solid rgb(14, 84, 14) ;
+    width:fit-content;
+    margin: 10px 0px;
+    color: white;
+
+    
+}
+
+.container h2 span{
+    color: rgb(8, 83, 8) ;
+}
+
+.container .input-field{
+    background-color:white;
+    display: flex ;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    width: 65%;
+    padding: 20px 10px;
+    margin: 30px 0px;
+    border-radius: 5px;
+
+}
+
+
+.container .input-field input{
+    border: none ;
+    outline: none;
+    font-size: 20px;
+    background-color: transparent;
+
+}
+
+.container .input-field img{
+    cursor: pointer;
+
+}
+
+.container .input-field img:hover{
+    transform: scale(0.8);
+    transition: all 0.6s ease-in;
+
+}
+
+.container #btn{
+    border: none;
+    color: white ;
+    background-color: green;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    width: "30px";
+    font-size: 18px;
+    font-weight: 100;
+
+}
+
+.container #btn:hover{
+    opacity: 0.5;
+    transition: opacity 0.5s ease-in ;
+    cursor: pointer;
+}
+
+
+
+@media (max-width:800px) {
+   
+
+    .container{
+        position: absolute;
+        top: 20%;
+        left: 10%;
+    }
+
+    
+    
+}
+
